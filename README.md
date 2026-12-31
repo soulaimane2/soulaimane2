@@ -21,7 +21,7 @@ This profile is a room you can walk through. Pick a spot and I’ll meet you the
 A stalled project, an AI product people don’t trust yet, or a team that needs a lead: that’s my kind of day.
 
 <p align="center">
-  <a href="https://soulaimane-negra.vercel.app"><img src="art/button-play.webp" height="92" alt="Play the full room on my website"></a>
+  <a href="https://negra.ma"><img src="art/button-play.webp" height="92" alt="Play the full room on my website"></a>
   <a href="mailto:ng.soulaimane@gmail.com"><img src="art/button-email.webp" height="92" alt="Email me"></a>
   <a href="https://www.linkedin.com/in/snegra"><img src="art/button-linkedin.webp" height="92" alt="LinkedIn"></a>
 </p>
