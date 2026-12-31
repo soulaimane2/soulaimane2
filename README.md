@@ -25,6 +25,6 @@ A stalled project, an AI product people don’t trust yet, or a team that needs 
   <a href="https://www.linkedin.com/in/snegra"><img src="art/button-linkedin.webp" height="92" alt="LinkedIn"></a>
 </p>
 
-<a href="room/team.md"><img src="art/mate.webp" width="44" align="right" alt="A tiny clay engineer in a hard hat, trying not to be seen"></a>
-
-*Every bit of clay here is sculpted in code with [claymation](https://github.com/fournarin/claymation) and [three.js](https://github.com/mrdoob/three.js). In dark mode, it’s night in my room.*
+<p align="right">
+  <a href="room/team.md"><img src="art/mate.webp" width="44" alt="A tiny clay engineer in a hard hat, trying not to be seen"></a>
+</p>
